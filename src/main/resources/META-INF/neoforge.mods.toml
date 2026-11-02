@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="entitymotionguard"
+version="1.0.0"
+displayName="Entity Motion Guard"
+authors="milkycloud-dev"
+logoFile="entitymotionguard_icon.png"
+displayURL="https://github.com/milkycloud-dev/entity-motion-guard"
+description='''
+Drops non-finite or absurd entity movement at the start of Entity.move, so an Infinity velocity cannot freeze the server thread in collision code.
+'''
+
+[[mixins]]
+config="entitymotionguard.mixins.json"
+
+[[dependencies.entitymotionguard]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.entitymotionguard]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
