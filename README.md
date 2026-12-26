@@ -1,3 +1,5 @@
+> **Source-Available Portfolio (All Rights Reserved)** — Source code is publicly visible solely for technical portfolio review and authorship verification (milkydev.xyz / Inflexus.world). Copying, compiling for deployment, running on third-party servers, redistribution, and AI/LLM-assisted adaptation are prohibited. [Full terms](https://inflexus.world/abuse).
+
 <p align="center"><img src="assets/icon.png" width="128" height="128" alt="Entity Motion Guard icon"></p>
 
 <h1 align="center">Entity Motion Guard</h1>
@@ -6,7 +8,6 @@
 
 <p align="center">
   <a href="https://github.com/milkycloud-dev/entity-motion-guard/actions/workflows/build.yml"><img src="https://github.com/milkycloud-dev/entity-motion-guard/actions/workflows/build.yml/badge.svg" alt="Build"></a>
-  <a href="https://github.com/milkycloud-dev/entity-motion-guard/releases/latest"><img src="https://img.shields.io/github/v/release/milkycloud-dev/entity-motion-guard" alt="Release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary-lightgrey" alt="License: proprietary"></a>
 </p>
 
@@ -39,10 +40,6 @@ Real gameplay never comes close to the limit: elytra with rockets, ender pearls 
 - NeoForge 21.1 or newer, or a NeoForge-based hybrid core (Youer, Mohist)
 - Java 21
 
-### Installation
-
-Download `entity-motion-guard-<version>.jar` from [Releases](https://github.com/milkycloud-dev/entity-motion-guard/releases) and put it into the server's `mods/` folder. Clients do not need it, but it does no harm there and protects singleplayer worlds the same way.
-
 ### Configuration
 
 One optional JVM flag: `-Dentitymotionguard.limit=<blocks>` changes the per-axis limit. Non-finite values are always dropped.
@@ -56,10 +53,6 @@ Checked on an isolated Youer 1.21.1 server with The Aether and Sable, using a he
 - A Swet with a rider, flung with `Infinity`, is handled the same way.
 - A normal fling of 2 blocks per tick still moves the entity.
 
-### Releases
-
-Every tag `v*` is built by GitHub Actions from this source and published in [Releases](../../releases). The build log of each release is public, so every jar can be traced to its commit.
-
 ### Known limitations
 
 - It treats the symptom. Whatever produced the broken velocity still does so; the log line names the entity and its rider so the cause can be found.
@@ -68,7 +61,8 @@ Every tag `v*` is built by GitHub Actions from this source and published in [Rel
 
 ### License
 
-Proprietary, all rights reserved. Official release binaries may be run unmodified on servers you operate. Copying, modifying or redistributing the code or the binaries requires written permission. Full terms: [LICENSE](LICENSE).
+View only. See [LICENSE](LICENSE) and [upstream notices](NOTICE-PATCHES.md).
+
 
 <a id="русский"></a>
 
@@ -97,10 +91,6 @@ Proprietary, all rights reserved. Official release binaries may be run unmodifie
 - NeoForge 21.1 и новее или гибридное ядро на NeoForge (Youer, Mohist)
 - Java 21
 
-### Установка
-
-Скачать `entity-motion-guard-<версия>.jar` из [Releases](https://github.com/milkycloud-dev/entity-motion-guard/releases) и положить в папку `mods/` сервера. Клиентам он не нужен, но и не мешает, а одиночные миры защищает так же.
-
 ### Настройка
 
 Один необязательный флаг JVM: `-Dentitymotionguard.limit=<блоки>` меняет предел по каждой оси. Нечисловые и бесконечные значения отбрасываются всегда.
@@ -114,10 +104,6 @@ Proprietary, all rights reserved. Official release binaries may be run unmodifie
 - Свет со всадником и скоростью `Infinity` обрабатывается так же.
 - Обычный толчок на 2 блока за тик по-прежнему двигает сущность.
 
-### Релизы
-
-Каждый тег `v*` собирается из этих исходников в GitHub Actions и публикуется в [Releases](../../releases). Лог сборки каждого релиза открыт, так что любой jar можно сверить с его коммитом.
-
 ### Ограничения
 
 - Мод лечит симптом. То, что выдало сломанную скорость, продолжает это делать; строка в логе называет сущность и всадника, чтобы найти причину.
@@ -126,4 +112,4 @@ Proprietary, all rights reserved. Official release binaries may be run unmodifie
 
 ### Лицензия
 
-Проприетарная, все права защищены. Официальные сборки из релизов можно запускать без изменений на своих серверах. Копировать, изменять и распространять код или сборки можно только с письменного разрешения. Полный текст: [LICENSE](LICENSE).
+Только для ознакомления. См. [условия](LICENSE) и [права авторов исходных компонентов](NOTICE-PATCHES.md).

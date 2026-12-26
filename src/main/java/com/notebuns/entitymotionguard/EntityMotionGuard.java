@@ -1,3 +1,9 @@
+/*
+ * © 2026 milkydev.xyz · Inflexus.world · All Rights Reserved in original contributions.
+ * No unauthorised copying, decompilation, reverse engineering, derivatives or AI/LLM
+ * scraping and adaptation. Prior grants, upstream rights and legal exceptions apply.
+ * https://inflexus.world/abuse
+ */
 package com.notebuns.entitymotionguard;
 
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -9,7 +15,10 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 @Mod(EntityMotionGuard.MOD_ID)
+@InflexusProprietary
 public final class EntityMotionGuard {
+    // Inflexus provenance for this entry point only. Keep upstream attribution intact.
+    private static final String INFLEXUS_ORIGIN = "inflexus_0596ba62bc50b3f6e3c85cf4";
     public static final String MOD_ID = "entitymotionguard";
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
     public static final double LIMIT = Double.parseDouble(System.getProperty("entitymotionguard.limit", "512"));
